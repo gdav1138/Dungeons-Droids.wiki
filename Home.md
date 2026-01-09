@@ -7,10 +7,7 @@ _Owner: D&D Team | Last updated: 2026-01-09 | Status: Draft_
 # Start Here
 This wiki is the **single source of truth** for the project. Keep this Home page current; everything else hangs off it.
 
-<table>
-  <tr>
-    <td>
-## Why MUD?
+# Why MUD?
 MUD (Multi-User Dungeon) games have existed in the video games sphere since the mid
 1970’s. They have captured a niche audience over the decades and are still played to this 
 day, most notably via web browsers and stand-alone clients. The story-telling, player 
@@ -21,9 +18,6 @@ advent of AI, a MUD style game that utilizes AI, from generating NPCs and quests
 world in which the entire game takes place, provides the opportunity for endless fun. The 
 aspects to be randomized/generated and the ways in which they will be retrieved and 
 deployed are highlighted within.
-    </td>
-  </tr>
-</table>
 
 ## Wiki Sections
 - [Project Overview & Goals](<Project Overview & Goals>)
