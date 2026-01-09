@@ -1,5 +1,3 @@
-# Navigation
-
 ## Start Here
 - [Home](<Home>)
 

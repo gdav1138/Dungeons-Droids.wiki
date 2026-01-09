@@ -31,7 +31,7 @@ deployed are highlighted within.
     - Coding Review – when and how is code reviewed, using pull-requests, formal review sessions, pair-programming, etc.
     - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
 - [Requirements & Scope](<Requirements & Scope>)
-  - Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
+  - Key project requirements in condensed form. Includes important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc).
 - [System Design (with diagrams)](<System Design (with diagrams)>)
   - The big picture: main parts, how they talk, data flow, key assumptions, and links to important resources (Design Doc). Builds a shared mental model so teammates and reviewers can follow your design.
 - [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)

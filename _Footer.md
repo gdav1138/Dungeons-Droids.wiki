@@ -5,9 +5,10 @@
 Single sources of truth (links only)
 - [Requirements Doc (PDF)](Requirements_Doc.pdf)
 - [Design Doc (PDF)](Design_Doc.pdf)
-- Project board: https://trello.com/b/dvU8nQd4/dungeons-and-droids
-- CI dashboard: https://example.com
-- Release artifacts: https://example.com
+- [Team Standards Doc (PDF)](Team_Standards.pdf)
+- [Project board](https://trello.com/b/dvU8nQd4/dungeons-and-droids)
+- CI dashboard: TBD
+- Release artifacts: TBD
 
 Other links
 - Repo: https://github.com/gdav1138/Dungeons-Droids
