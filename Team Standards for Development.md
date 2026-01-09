@@ -2,28 +2,20 @@ _Owner: D&D Team | Last updated: 2026-01-09 | Status: Draft_
 
 # Team Standards for Development
 
-Below is a snapshot of how the team is working through the project. Inside you will find details about how code is written, how changes are reviewed and features tested as well as how updates will be shipped. These standards are flexible and may evolve over the course of the project and will be noted here if that occurs. 
-
-- A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
-  - Team Communication Standards – Concise summary of 461 policy. Update if necessary.
-  - Coding Standards – language/style guides, linting, formatting, comments, etc.
-  - Testing Plan & How to Run Tests – What you test (unit, integration, manual checks), test data, and how to run everything.
-  - Branching & Release – git flow, versioning, tagging, release checklist.
-  - Coding Review – when and how is code reviewed, using pull-requests, formal review sessions, pair-programming, etc.
-  - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
+Below is a snapshot of how the team is working through the project. Inside you will find details about how code is written, how changes are reviewed and features tested as well as how updates will be shipped. These standards are flexible and may evolve over the course of the project and will be noted here if that occurs.
 
 ## Team Communication Standards (461 policy summary)
 - Primary channel:
-  - Mircosoft Teams
+  - Microsoft Teams
 - Response expectations:
-  - Team members are expected to check in at the beginning of each week to plan ahead. Any blockers that occur should be communicated early. Reasonable expectations for responses to team queries are also expected. 
+  - Team members are expected to check in at the beginning of each week to plan. Any blockers that occur should be communicated early. Reasonable expectations for responses to team queries are also expected. 
 - Meeting cadence:
-  - Meetings are held as needed along with the weekly check ins. Weekly check-ins can include:
+  - Meetings are held as needed along with the weekly check-ins. Weekly check-ins can include:
     - Reporting progress on feature/work
     - Setting goals for the week or upcoming sprints
     - Bringing up concerns or potential blockers
 - Decision capture:
-  - Should there be any disagreement on specific aspects of the project, traditional voting is employed be all members and majority consensus will drive the decision. This will be completed in teams should such an occurance arises. 
+  - Should there be any disagreement on specific aspects of the project, traditional voting is employed by all members and majority consensus will drive the decision. This will be completed in teams should such an occurrence arise. 
 
 ## Coding Standards
 - Languages & style guides:
@@ -72,7 +64,7 @@ TBD (Will likely include a full playthrough test along with potential unit tests
 ```
 
 ## Branching & Release
-- Branch model (e.g., trunk-based or GitFlow):
+- Branch model:
   - GitFlow
 - Branch naming: 
   - Main for primary branch
@@ -93,7 +85,7 @@ TBD (Will likely include a full playthrough test along with potential unit tests
 - When pair-programming is used: As needed for any potential blockers
 
 ## CI/CD
-- Pipeline triggers: TBD
+- Pipeline triggers: New Feature Implementation
 - Stages: build → run → manually test → deploy
 - Environments: 
   - Local development environments (PyCharm)

@@ -20,7 +20,7 @@ Below is a snapshot of the requirements for the project, along with key user sto
 
 ### Non-functional requirements (metrics)
 - Responsiveness: 
-    - Targetting a response time of 3 to 4 seconds per command, less if not prompting AI. 
+    - Targeting a response time of 3 to 4 seconds per command, less if not prompting AI. 
 - Reliability: 
     - Reliably return to previously unfinished adventures.
     - Retention of data per turn to avoid loss of progress should a crash occur. 
@@ -28,7 +28,7 @@ Below is a snapshot of the requirements for the project, along with key user sto
     - Ideally designed for a small userbase, with options to expand if necessary. 
 - Security baseline:
     - User accounts necessary for storage of characters.
-    - Passwords encrptyed.
+    - Passwords encrypted.
 
 ## Key user stories
 - As a player, I want to converse with NPCs using normal language to make conversations feel real and natural. 

@@ -33,7 +33,7 @@ deployed are highlighted within.
 - [Requirements & Scope](<Requirements & Scope>)
   - Key project requirements in condensed form. Includes important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc).
 - [System Design (with diagrams)](<System Design (with diagrams)>)
-  - The big picture: main parts, how they talk, data flow, key assumptions, and links to important resources (Design Doc). Builds a shared mental model so teammates and reviewers can follow your design.
+  - The big picture: main parts, how they talk, data flow, key assumptions, and links to important resources via footer. Proivides a shared mental model for teammates and reviewers to follow the design.
 - [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
   - Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
