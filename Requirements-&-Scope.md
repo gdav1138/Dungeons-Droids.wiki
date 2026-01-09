@@ -1,1 +1,0 @@
-Key requirements are as follows: 
