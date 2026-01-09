@@ -1,14 +1,14 @@
-**Owner:** TBD  
+**Owner:** D&D Team
 **Last updated:** 2026-01-09  
 **Status:** Draft
 
 Single sources of truth (links only)
-- Requirements doc: https://example.com
-- Design doc: https://example.com
-- Project board: https://example.com
+- [Requirements Doc (PDF)](Requirements_Doc.pdf)
+- [Design Doc (PDF)](Design_Doc.pdf)
+- Project board: https://trello.com/b/dvU8nQd4/dungeons-and-droids
 - CI dashboard: https://example.com
 - Release artifacts: https://example.com
 
 Other links
-- Repo: https://example.com
+- Repo: https://github.com/gdav1138/Dungeons-Droids
 - Contact: https://example.com

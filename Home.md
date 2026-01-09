@@ -21,7 +21,7 @@ deployed are highlighted within.
 
 ## Wiki Sections
 - [Project Overview & Goals](<Project Overview & Goals>)
-  - A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
+  - A one-page summary of the problem our project seeks to solve.
 - [Team Standards for Development](<Team Standards for Development>)
   - A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
     - Team Communication Standards – Concise summary of 461 policy. Update if necessary.
