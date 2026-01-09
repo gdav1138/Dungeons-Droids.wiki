@@ -1,31 +1,54 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: D&D Team | Last updated: 2026-01-09 | Status: Draft_
 
 # Requirements & Scope
 
-> Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
+Below is a snapshot of the requirements for the project, along with key user stories and features to implement in this given term. For a full deep dive of the requirements, see the footer for the provided requirements document. 
 
 ## Condensed requirements
 ### Functional requirements
-1. TBD
-2. TBD
-3. TBD
+1. Free form player commands
+    - Players will be able to use language commands rather than dealing with fixed dialogue trees. 
+    - Core commands available for movement (north/south/east/west), look, talk, fight, inventory, and restart. 
+2. AI driven generation
+    - AI generates rooms, NPCs, dialogue, puzzles and combat narration.
+    - Seeded generation and state storage ensures consistent playthroughs
+3. Core RPG Systems
+    - Character system, including hit points, experience, level and stats.
+    - Inventory system that houses weapons, armor and various other items used in gameplay/combat. 
+4. Persistent Game State
+    - Player character and world state is stored for return visits.
 
 ### Non-functional requirements (metrics)
-- Responsiveness: TBD
-- Reliability: TBD
-- Scale / projected users: TBD
-- Security baseline: TBD
+- Responsiveness: 
+    - Targetting a response time of 3 to 4 seconds per command, less if not prompting AI. 
+- Reliability: 
+    - Reliably return to previously unfinished adventures.
+    - Retention of data per turn to avoid loss of progress should a crash occur. 
+- Scale / projected users:
+    - Ideally designed for a small userbase, with options to expand if necessary. 
+- Security baseline:
+    - User accounts necessary for storage of characters.
+    - Passwords encrptyed.
 
 ## Key user stories
-- As a **TBD**, I want **TBD**, so that **TBD**.
-- As a **TBD**, I want **TBD**, so that **TBD**.
+- As a player, I want to converse with NPCs using normal language to make conversations feel real and natural. 
+- As a player, I want a new story with new NPCs, rooms, and items on each new playthrough.
+- As a player, I want to be able to return to my adventure when I am unable to complete a playthrough in one sitting. 
 
 ## Scope
 ### In-scope (this term)
-- TBD
+- Single-Player implementation only
+- AI-generated dialogue, room descriptions, and themes (selectable if possible)
+- Core mechanics:
+    - Movement
+    - NPC interaction (conversations/fighting/trading)
+    - Inventory management
+    - Basic combat
+    - End game loop
 
 ### Out-of-scope
-- TBD
+- Large Scale deployment w/ large userbase
+- Multiplayer support
 
 ## Project risks (high-level)
 - Risk: TBD → Mitigation: see [Risk Register & Mitigations](<Risk Register & Mitigations>)
