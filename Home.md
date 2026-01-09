@@ -1,26 +1,31 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: D&D Team | Last updated: 2026-01-09 | Status: Draft_
+
+<td align="center">
+  <img src="home_adventure.png" alt="Dungeons and Droids" width="1000">
+</td>
 
 # Start Here
 This wiki is the **single source of truth** for the project. Keep this Home page current; everything else hangs off it.
+
 <table>
   <tr>
     <td>
-
-## Tips that keep wikis useful:
-- One-page "Start Here" stays current; everything else hangs off it.
-- Owners + "Last updated" at the top of each page.
-- Link to single source of truth (boards, repos, dashboards) – don't duplicate anything.
-- Short ADRs, often – Architecture Decision Records (ADRs) tiny notes that capture an important technical decision, the context, and the consequences. 5–10 minutes each saves hours later.
-- Links to demo scripts – double as acceptance tests and presentation prep.
-
-    </td>
-    <td align="right">
-      <img src="Wiki-Scholars.png" alt="Wiki Scholars" width="1000">
+## Why MUD?
+MUD (Multi-User Dungeon) games have existed in the video games sphere since the mid
+1970’s. They have captured a niche audience over the decades and are still played to this 
+day, most notably via web browsers and stand-alone clients. The story-telling, player 
+interactions, and variety of role-playing mechanics have provided players with a multitude 
+of ways in which they could explore and enjoy themselves. But what of a system that can 
+create a random story, theme, interactions and loot upon every play through? With the 
+advent of AI, a MUD style game that utilizes AI, from generating NPCs and quests, to the 
+world in which the entire game takes place, provides the opportunity for endless fun. The 
+aspects to be randomized/generated and the ways in which they will be retrieved and 
+deployed are highlighted within.
     </td>
   </tr>
 </table>
 
-## REQUIRED: Must-have wiki pages (if applicable to your project)
+## Wiki Sections
 - [Project Overview & Goals](<Project Overview & Goals>)
   - A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
 - [Team Standards for Development](<Team Standards for Development>)
@@ -43,30 +48,13 @@ This wiki is the **single source of truth** for the project. Keep this Home page
   - For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
   - Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
-
-## Recommended pages (choose 3 or more)
-- [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
-- [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
-- [Risk Register & Mitigations](<Risk Register & Mitigations>)
-- [Data, Security, and Ethics](<Data, Security, and Ethics>) – What data you collect, how you protect it, and any ethical risks or mitigations.
-- [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>) – short, dated decisions with context.
-- [API Spec](<API Spec>) – endpoints/contracts, example requests/responses.
-- [Data Model & Schemas](<Data Model & Schemas>) – ERD, migrations strategy, seed data.
-- [UI / UX](<UI - UX>) – wireframes, component library, accessibility checklist.
-- [Observability](<Observability>) – logging, metrics, tracing; what to check first when things break.
-- [Security & Privacy](<Security & Privacy>) – threat model, secrets handling, authZ/authN, data retention.
-- [Meeting Notes & Decisions Log](<Meeting Notes & Decisions Log>) – quick summaries and action items.
-- [Demo Scripts](<Demo Scripts>) – step-by-step flows for sprint demos & final presentation.
-- [Deployment Guide](<Deployment Guide>) – prod/staging setup, environment variables, provisioning steps.
-- [User Guide](<User Guide>) – user guide and walkthrough.
-- [How it Works](<How it Works>) – Details on the ideas behind the code.
-- [Ethics, Accessibility, & Inclusive Design](<Ethics, Accessibility, & Inclusive Design>) – risks, mitigations, checklists.
-- [GenAI Usage Log & Citations](<GenAI Usage Log & Citations>) – how AI was used, prompts/summaries, attributions (matches course policy).
-- [Handoff & Future Work](<Handoff & Future Work>) – known gaps, next steps, wishlist, lessons learned.
-- [Licenses & Credits](<Licenses & Credits>) – third-party deps, licenses, attributions.
-- [Glossary](<Glossary>) – project-specific terms and abbreviations.
-- [Release Notes / Changelog](<Release Notes - Changelog>) – human-readable highlights per release.
-- [FAQ](<FAQ>) – The beginnings of a knowledge base.
+- [API Spec](<API Spec>) 
+  - Endpoints/contracts, example requests/responses.
+- [Data Model & Schemas](<Data Model & Schemas>) 
+  - ERD, migrations strategy, seed data.
+- [User Guide](<User Guide>) 
+  - User guide and walkthrough.
+- [FAQ](<FAQ>)
 
 ## Demo checklist (definition of success)
 - [ ] TBD
