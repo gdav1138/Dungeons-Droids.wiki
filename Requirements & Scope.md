@@ -1,4 +1,4 @@
-_Owner: D&D Team | Last updated: 2026-01-09 | Status: Draft_
+_Owner: D&D Team | Last updated: 2026-01-29 | Status: Draft_
 
 # Requirements & Scope
 
@@ -6,9 +6,10 @@ Below is a snapshot of the requirements for the project, along with key user sto
 
 ## Condensed requirements
 ### Functional requirements
-1. Free form player commands
+1. Structured text commands with AI-assisted dialogue
     - Players will be able to use language commands rather than dealing with fixed dialogue trees. 
     - Core commands available for movement (north/south/east/west), look, talk, fight, inventory, and restart. 
+    - Commands are executed via the user, while AI is used to generate narrative aspects. 
 2. AI driven generation
     - AI generates rooms, NPCs, dialogue, puzzles and combat narration.
     - Seeded generation and state storage ensures consistent playthroughs
@@ -16,7 +17,8 @@ Below is a snapshot of the requirements for the project, along with key user sto
     - Character system, including hit points, experience, level and stats.
     - Inventory system that houses weapons, armor and various other items used in gameplay/combat. 
 4. Persistent Game State
-    - Player character and world state is stored for return visits.
+    - Player character and world state is stored for return visits via MongoDB.
+    - World state is rehydrated per session to support continued playthroughs. 
 
 ### Non-functional requirements (metrics)
 - Responsiveness: 

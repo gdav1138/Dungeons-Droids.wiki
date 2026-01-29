@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: TBD | Last updated: 2026-01-29 | Status: Draft_
 
 # Developer Setup & Project Conventions
 
@@ -12,10 +12,10 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 5. Run tests
 
 ## Prerequisites
-- Runtime(s): TBD
-- Package manager(s): TBD
-- Database(s): TBD
-- Tooling (Docker/Make/etc.): TBD
+- Python 3.x
+- Flask
+- MongoDB
+- .env with URI for MongoDB
 
 ## Clone and setup
 ```bash
@@ -38,10 +38,11 @@ TBD
 ```
 
 ## Repo layout (conventions)
-- `/src`: TBD
-- `/docs`: TBD
-- `/scripts`: TBD
-- `/infra`: TBD
+- `/app.py`: Flask entry point
+- `/main_loop.py`: gameplay command loop
+- `/room.py`: World and navigation
+- `/npc.py`: NPC generation and dialoguje retention
+- `/map_generator.py`: Map rendering from AI-driven room generation
 
 ## Wiki editing workflow (optional but recommended)
 - Decide whether edits happen in GitHub UI or via a local git workflow.

@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: TBD | Last updated: 2026-01-29 | Status: Draft_
 
 # Data Model & Schemas
 
@@ -6,10 +6,24 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 Document ERD-level entities, migration strategy, and seed data.
 
 ## Entities
-- TBD
+1. User
+    - user_id
+    - username
+    - password_hash
+    - _player_character_id
+2. PlayerCharacter 
+    - name
+    - stats
+    - level
+    - health
+3. Room
+    - room_id
+    - room_description
+    - room_holder (coordinate system to keep track of what rooms are where)
+4. NPC
 
 ## Relationships (ERD notes)
-- TBD
+- NPCs share a space in the Room entity for now.
 
 ## Migrations strategy
 - Tool: TBD

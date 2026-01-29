@@ -1,4 +1,4 @@
-_Owner: D&D Team | Last updated: 2026-01-09 | Status: Draft_
+_Owner: D&D Team | Last updated: 2026-01-29 | Status: Draft_
 
 # System Design (with diagrams)
 
@@ -11,17 +11,19 @@ Below is a high-level overview of the Dungeons & Droids project, including main 
   - Displays text output and map
   - Place for user to enter commands to interact with the game
 - API/service(s):
-  - Flask
-  - OpenAI API
-    - Primary content generation service
+  - Flask backend
+  - OpenAI API Content
+    - NPCs
+    - Rooms
+    - Maps
 - Data store(s):
   - MongoDB (Utilizing 'Documents')
-  - Stores persistent game variables such as:
+  - Stores persistent game variables:
     - Characters
     - Rooms
     - NPCs
-    - Items
   - Documents utilize dynamically generated ID's to assist w/ referencing other docs as needed.
+  - Game world state, including rooms, NPCs, and maps, are maintained in memory per user session and rehydrated on game restart. 
 - External dependencies:
   - OpenAI & MongoDB: Will require an internet connection to make the required API calls 
 
@@ -34,7 +36,7 @@ Below is a high-level overview of the Dungeons & Droids project, including main 
 3. State Callback
   - The backend will retrieve the necessary state given the relevant action. For example, when going into the player's inventory, the backend will retrieve the given items from the database of what is currently stored for that player in that given session. 
 4. AI Generation
-  - If the command is not for something already stored in the database, the backend will then call the OpenAI API.
+  - AI is invoked only when content is first encountered. For example, exploring a new room that the player has not entered before. 
   - Once generated, the content is returned in a structured JSON format for storage
 5. Save State
   - After generation and resolution of the action, update the state of the session with any new relevant data. 
@@ -56,7 +58,7 @@ flowchart LR
 ## Key assumptions
 - Each session is single-player only
 - AI-generated content is restricted only by the parameters in place, such as seeds, prompts, and relevant stored data. 
-- Correct implementation of the database is required in order to maintain consistency in the game world.
+- World state persistence is session based.
 
 ## Notes for diagrams, images, and rich docs
 - Above diagram is simplified for the purpose of this wiki. Refer to the design document in the footer for a more technical diagram under the "System Architecture" header.
