@@ -13,3 +13,19 @@ _Owner: TBD | Last updated: 2026-02-09 | Status: Draft_
   - **Why:** TBD
   - **Consequences:** TBD
 
+- **Date:** 2026-02-10
+  - **Owner:** Gage Davelaar
+  - **Question:** How will the NPC engage in combat?
+  - **Options considered:** A) Callable functions in the NPC class, B) Creating a combat control feature, C)Combination of the two?
+  - **Decision:** TBD
+  - **Why:** TBD
+  - **Consequences:** TBD
+
+- **Date:** 2026-02-10
+  - **Owner:** Gage Davelaar
+  - **Question:** What rewards will the player recieve after combat?
+  - **Options considered:** A) Experience Points, B) New Skills, C)New Items, D)Combination
+  - **Decision:** TBD
+  - **Why:** TBD
+  - **Consequences:** TBD
+
