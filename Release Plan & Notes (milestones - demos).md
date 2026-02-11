@@ -19,6 +19,10 @@ _Owner: TBD | Last updated: 2026-02-09 | Status: Draft_
 **Known issues**
 - NPC is not stored on a character reload and data is only stored during a single play session.
 
+### Demo readiness checklist
+- [x] Tests passing
+- [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
+
 ### Milestone 2 — Combat (Target: 2026-02-15)
 **What’s new**
 - Engage in combat with hostile npcs
@@ -32,6 +36,10 @@ _Owner: TBD | Last updated: 2026-02-09 | Status: Draft_
 **Known issues**
 - TBD
 
+### Demo readiness checklist
+- [x] Tests passing
+- [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
+
 ### Milestone 3 — TBD (Target: YYYY-MM-DD)
 **What’s new**
 - TBD
@@ -43,8 +51,7 @@ _Owner: TBD | Last updated: 2026-02-09 | Status: Draft_
 **Known issues**
 - TBD
 
-## Demo readiness checklist (per milestone)
-- [ ] Tests passing
-- [ ] Demo script updated: [Demo Scripts](<Demo Scripts>)
+### Demo readiness checklist
+- [x] Tests passing
 - [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
 
