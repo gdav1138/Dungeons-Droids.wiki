@@ -1,4 +1,4 @@
-_Owner: D&D Team | Last updated: 2026-01-29 | Status: Draft_
+_Owner: D&D Team | Last updated: 2026-02-17 | Status: Draft_
 
 # Requirements & Scope
 
@@ -12,10 +12,16 @@ Below is a snapshot of the requirements for the project, along with key user sto
     - Commands are executed via the user, while AI is used to generate narrative aspects. 
 2. AI driven generation
     - AI generates rooms, NPCs, dialogue, puzzles and combat narration.
-    - Seeded generation and state storage ensures consistent playthroughs
+    - Seeded generation and state storage ensures consistent playthroughs.
+    - AI provider abstraction via call_ai().
 3. Core RPG Systems
-    - Character system, including hit points, experience, level and stats.
-    - Inventory system that houses weapons, armor and various other items used in gameplay/combat. 
+    - Character system
+        - Hit points, experience, level and stats.
+    - Inventory system
+        - Rarity-based item system
+        - Deterministic room-based loot
+        - Pickup/drop persistence 
+        - Visual indicator for item rarity via rendered map
 4. Persistent Game State
     - Player character and world state is stored for return visits via MongoDB.
     - World state is rehydrated per session to support continued playthroughs. 

@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-29 | Status: Draft_
+_Owner: TBD | Last updated: 2026-02-17 | Status: Draft_
 
 # Developer Setup & Project Conventions
 
@@ -15,6 +15,7 @@ _Owner: TBD | Last updated: 2026-01-29 | Status: Draft_
 - Python 3.x
 - Flask
 - MongoDB
+- Gemini API key
 - .env with URI for MongoDB
 
 ## Clone and setup

@@ -1,4 +1,4 @@
-_Owner: D&D Team | Last updated: 2026-01-29 | Status: Draft_
+_Owner: D&D Team | Last updated: 2026-02-17 | Status: Draft_
 
 # System Design (with diagrams)
 
@@ -8,11 +8,13 @@ Below is a high-level overview of the Dungeons & Droids project, including main 
 ### Components
 - Client/UI:
   - Web-based user interface (HTML and JavaScript)
-  - Displays text output and map
+    - Displays text input/output
+  - Pillow-based map rendering
+    - Displays map via minimap ASCII renderer
   - Place for user to enter commands to interact with the game
 - API/service(s):
   - Flask backend
-  - OpenAI API Content
+  - Google Gemini API (gemini-2.5-flash-lite)
     - NPCs
     - Rooms
     - Maps
@@ -22,10 +24,20 @@ Below is a high-level overview of the Dungeons & Droids project, including main 
     - Characters
     - Rooms
     - NPCs
-  - Documents utilize dynamically generated ID's to assist w/ referencing other docs as needed.
+  - Documents utilize dynamically generated ID's to assist w/ referencing other docs as needed. (See Data Model & Schemas)
   - Game world state, including rooms, NPCs, and maps, are maintained in memory per user session and rehydrated on game restart. 
 - External dependencies:
   - OpenAI & MongoDB: Will require an internet connection to make the required API calls 
+  
+## State Management
+- Game flow managed by section-based state assignment. Section's are setup in the following order:
+  - Starting --> Initialize game and either start anew or load saved PlayerCharacter.
+  - GetPlayerName --> If new player, begin with assigning name
+  - GetPlayerPronouns --> Setup pronouns for descriptions or skip
+  - GetPlayerAppearance --> Setup more descriptions of character
+  - ConfirmPlayerStats --> Assign stat points to character and confirm
+  - MainGameLoop --> Main gameplay loop, houses all interactions from moving to say commands.
+  - Restart --> Allows user to start a new game with a new character, beginning at the top of the game flow.
 
 ### Data flow
 1. Player Input

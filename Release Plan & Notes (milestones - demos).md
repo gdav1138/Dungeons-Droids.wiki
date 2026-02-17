@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-02-09 | Status: Draft_
+_Owner: TBD | Last updated: 2026-02-17 | Status: Draft_
 
 # Release Plan & Notes (milestones/demos)
 
@@ -17,13 +17,13 @@ _Owner: TBD | Last updated: 2026-02-09 | Status: Draft_
     - Try asking what there is to do or who they are. Think "friendly conversation" when engaging.
 
 **Known issues**
-- NPC is not stored on a character reload and data is only stored during a single play session.
+- No known issues (NPC storage issue was resolved!)
 
 ### Demo readiness checklist
 - [x] Tests passing
 - [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
 
-### Milestone 2 — Combat (Target: 2026-02-15)
+### Milestone 2 — Combat (Target: 2026-02-20)
 **What’s new**
 - Engage in combat with hostile npcs
 - Earn experience for winning the fight
@@ -38,6 +38,21 @@ _Owner: TBD | Last updated: 2026-02-09 | Status: Draft_
 
 ### Demo readiness checklist
 - [x] Tests passing
+- [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
+
+### Milestone 3 — Equip/Unequip items to character slots (Target: 2026-02-20)
+**What’s new**
+- Equip PlayerCharacter with items picked up from rooms and provide that PlayerCharacter with the bonuses of equipped item.
+
+**How to try it**
+1. TBD
+2. TBD
+
+**Known issues**
+- TBD
+
+### Demo readiness checklist
+- [ ] Tests passing
 - [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
 
 ### Milestone 3 — TBD (Target: YYYY-MM-DD)
