@@ -10,7 +10,7 @@ _Owner: TBD | Last updated: 2026-02-17 | Status: Draft_
 - Restrict player from moving onto a new room unless they engage in a conversation with the NPC 
 
 **How to try it**
-1. Try any of the move commands prior to talking to the NPC to see if they 'block' your movement.
+1. Try any of the move commands or movement buttons prior to talking to the NPC to see if they 'block' your movement.
     - 'north', 'south', 'east', 'west'
 2. If blocked, utilize the 'say <message>' command to talk with the NPC.
 3. Attempt to move to a new room. If the way is still blocked, you have not engaged with the NPC in a meaningful way.
