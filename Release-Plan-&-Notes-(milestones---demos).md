@@ -40,7 +40,7 @@ _Owner: TBD | Last updated: 2026-02-17 | Status: Draft_
 - [x] Tests passing
 - [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
 
-### Milestone 3 — Equip/Unequip items to character slots (Target: 2026-02-20)
+### Milestone 3 — Equip/Unequip items to character slots (Target: 2026-03-16)
 **What’s new**
 - Equip PlayerCharacter with items picked up from rooms and provide that PlayerCharacter with the bonuses of equipped item.
 
