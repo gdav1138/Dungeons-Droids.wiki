@@ -1,4 +1,4 @@
-_Owner: D&D Team | Last updated: 2026-02-17 | Status: Draft_
+_Owner: Dungeons N Droids Team | Last updated: 2026-04-30 | Status: Draft_
 
 # System Design (with diagrams)
 
@@ -7,35 +7,44 @@ Below is a high-level overview of the Dungeons & Droids project, including main 
 ## Big picture
 ### Components
 - Client/UI:
-  - Web-based user interface (HTML and JavaScript)
-    - Displays text input/output
+  - Web-based user interface (HTML, CSS, and JavaScript)
+    - Displays text input/output, inventory panel, stats panel and room name
   - Pillow-based map rendering
-    - Displays map via minimap ASCII renderer
+    - Displays a top-down map and a minimap ASCII renderer showing the dungeon grid
+    - Highlights items, props, and NPCs
   - Place for user to enter commands to interact with the game
 - API/service(s):
   - Flask backend
-  - Google Gemini API (gemini-2.5-flash-lite)
-    - NPCs
-    - Rooms
-    - Maps
+  - Anthropic Claude API (claude-haiku-4-5-20251001)
+    - NPC generation (names, descriptions, dialogue, combat narration)
+    - Room description generation
+    - Map layout
+    - Item generation (creates 1-3 items per room fitting the theme of the current run)
+    - NPC negotiation and pass/block decisions
 - Data store(s):
-  - MongoDB (Utilizing 'Documents')
-  - Stores persistent game variables:
-    - Characters
-    - Rooms
-    - NPCs
+  - MongoDB Atlas (Utilizing 'Documents')
+  - Stores persistent game variables via 'Collections':
+    - Characters - Full player character state, including stats, inventory, equipment, quests, rooms visited and world map
+    - Rooms - Room descriptions, items present in the room, and NPCs in the room
+    - NPCs - NPC attributes, conversation history, and position in the dungeon map.
+    - Users - account credentials and the character belonging to said account. 
   - Documents utilize dynamically generated ID's to assist w/ referencing other docs as needed. (See Data Model & Schemas)
   - Game world state, including rooms, NPCs, and maps, are maintained in memory per user session and rehydrated on game restart. 
 - External dependencies:
-  - OpenAI & MongoDB: Will require an internet connection to make the required API calls 
+  - Anthropic API & MongoDB: Will require an internet connection to make the required API calls 
+  - bcrypt: Password hashing for user authentication
+  - Pillow (PIL): Room map image generation
+  - python-dotenv: Environment variables (API keys)
   
 ## State Management
 - Game flow managed by section-based state assignment. Section's are setup in the following order:
-  - Starting --> Initialize game and either start anew or load saved PlayerCharacter.
-  - GetPlayerName --> If new player, begin with assigning name
-  - GetPlayerPronouns --> Setup pronouns for descriptions or skip
-  - GetPlayerAppearance --> Setup more descriptions of character
-  - ConfirmPlayerStats --> Assign stat points to character and confirm
+  - Starting --> Initialize game and either start anew or load saved PlayerCharacter from the MongoDB.
+    - If new: 
+    - GetPlayerTheme --> Choose a world theme from medieval, steampunk, or cyberpunk.
+    - GetPlayerName --> If new player, begin with assigning name
+    - GetPlayerPronouns --> Setup pronouns for descriptions or skip
+    - GetPlayerAppearance --> Setup more descriptions of character
+    - ConfirmPlayerStats --> Assign stat points to character and confirm
   - MainGameLoop --> Main gameplay loop, houses all interactions from moving to say commands.
   - Restart --> Allows user to start a new game with a new character, beginning at the top of the game flow.
 
@@ -60,11 +69,13 @@ Below is a high-level overview of the Dungeons & Droids project, including main 
 ```mermaid
 flowchart LR
   User -->|Text Command| UI
-  UI -->|HTTP Request| Backend
-  Backend -->|Query / Update| MongoDB
-  Backend -->|Generate Content| OpenAI
-  OpenAI -->|Generated Content| Backend
+  UI -->|HTTP Request| Flask Backend
+  Flask Backend -->|Query / Update| MongoDB
+  Flask Backend -->|Generate Content| Anthropic Claude API
+  Flask Backend -->|Pillow| Room Map Image
+  Anthropic Claude API -->|Generated Content| Backend
   Backend -->|Output Results| UI
+  Room Map Image -->| UI
 ```
 
 ## Key assumptions
