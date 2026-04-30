@@ -51,6 +51,7 @@ Below is a high-level overview of the Dungeons & Droids project, including main 
 ### Data flow
 1. Player Input
   - Player can enter a command via text in the UI (move north, talk, etc.)
+  - Player can also press the movement buttons and the restart button to input movement commands and the restart command. 
 2. Process Command
   - UI will send the command to the backend for processing
   - The backend will parse the command and identify the next action to take (with errors for possible invalid commands if necessary)
@@ -58,7 +59,7 @@ Below is a high-level overview of the Dungeons & Droids project, including main 
   - The backend will retrieve the necessary state given the relevant action. For example, when going into the player's inventory, the backend will retrieve the given items from the database of what is currently stored for that player in that given session. 
 4. AI Generation
   - AI is invoked only when content is first encountered. For example, exploring a new room that the player has not entered before. 
-  - Once generated, the content is returned in a structured JSON format for storage
+  - Once generated, the content is returned in a structured JSON format for storage. 
 5. Save State
   - After generation and resolution of the action, update the state of the session with any new relevant data. 
 6. Output Results
